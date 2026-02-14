@@ -1,0 +1,16 @@
+/venv
+
+/pro/utils/migrations
+/pro/configs/__pycache__
+/pro/routs/__pycache__
+/pro/routs/auth/__pycache__
+/pro/database/__pycache__
+/pro/utils/__pycache__
+
+/base/db
+/pro/db
+
+/base/configs/__pycache__
+/base/routs/__pycache__
+/base/database/__pycache__
+/base/routs/auth/__pycache__
